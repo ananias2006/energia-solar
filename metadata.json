@@ -1,0 +1,6 @@
+{
+  "name": "Hermes do Prado Nogueira - Soluções Elétricas e Energia Solar",
+  "description": "Projetos e execução de energia solar On-Grid e híbrida, gerenciamento de energia elétrica, estudos de demanda com laudos técnicos e carregamento de veículos elétricos (SAVE) para comércios e condomínios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-navy: #040A16;
+  --color-brand-navy-soft: #071226;
+  --color-brand-blue: #0B5ED7;
+  --color-brand-blue-hover: #1A6FE8;
+  --color-brand-blue-deep: #084298;
+  --color-brand-sky: #38BDF8;
+  --color-brand-ice: #E0F2FE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #040A16;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes hermesSunSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hermesEmblemSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hermesShimmer {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(360%);
+  }
+}
+
+.hermes-sun-spin {
+  animation: hermesSunSpin 18s linear infinite;
+}
+
+.hermes-emblem-spin {
+  animation: hermesEmblemSpin 44s linear infinite;
+}
+
+.hermes-shimmer {
+  animation: hermesShimmer 2.8s ease-in-out infinite;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040A16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hermes-sun-spin,
+  .hermes-emblem-spin,
+  .hermes-shimmer {
+    animation: none;
+  }
+}
